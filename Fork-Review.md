@@ -1,3 +1,9 @@
+* https://github.com/fourmatsee/reactor-knockoff/
+
+  Latest commit reviewed: [db6450ff](https://github.com/fourmatsee/reactor-knockoff/commit/db6450ffeae2510f9a36abbf55459b409380bebc)
+
+  Review notes:  just some cheat related edits
+
 * https://github.com/TheActualSlimShady/reactor-knockoff-2/
 
   Latest commit reviewed: [46f771cd](https://github.com/TheActualSlimShady/reactor-knockoff-2/commit/46f771cd1bdc57c3d88a57a53ad617fdb5eee505)
